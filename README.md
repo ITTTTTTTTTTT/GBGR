@@ -1,0 +1,1 @@
+The `checkpoints` and `chronos_model` can be obtained from the code associated with the paper "TS-RAG: Retrieval-Augmented Generation-Based Time Series Foundation Models Are Stronger Zero-Shot Forecasters," presented at NIPS 2025.
